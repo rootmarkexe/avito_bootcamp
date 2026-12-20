@@ -1,0 +1,73 @@
+{
+  "models": [
+    "output/classic",
+    "output/listwise",
+    "output/qa",
+    "output/qwen_full_scores",
+    "output/qwen_short_scores"
+  ],
+  "selected": {
+    "Goods": {
+      "vertical": "Goods",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "threshold": 0.45000000000000007,
+      "cal_f1": 0.9328165374677002
+    },
+    "Transport": {
+      "vertical": "Transport",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "threshold": 0.35000000000000003,
+      "cal_f1": 0.9563758389261745
+    },
+    "Realty": {
+      "vertical": "Realty",
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "threshold": 0.6000000000000001,
+      "cal_f1": 0.9277566539923955
+    },
+    "Services": {
+      "vertical": "Services",
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "threshold": 0.37500000000000006,
+      "cal_f1": 0.8362068965517241
+    }
+  },
+  "calibration": {
+    "macro": 0.9132889817344986,
+    "Goods": 0.9328165374677002,
+    "Transport": 0.9563758389261745,
+    "Realty": 0.9277566539923955,
+    "Services": 0.8362068965517241
+  },
+  "validation": {
+    "macro": 0.8935561659792405,
+    "Goods": 0.9430379746835443,
+    "Transport": 0.9477167438782264,
+    "Realty": 0.8918032786885246,
+    "Services": 0.7916666666666666
+  }
+}
